@@ -7,8 +7,8 @@
 
 An end-to-end, zero-leakage churn prediction and budget-constrained retention decision system built on the **UCI Online Retail II** dataset (Dec 2009 – Dec 2011). Designed to answer three practical questions for a business owner: *Who is likely to leave? Who is worth spending money to save? And how much net profit does the campaign generate?*
 
-- **Live App:** `https://antbox-churnguard.streamlit.app/`
-- **Repository:** `https://github.com/aayushmansingh051/antbox-churn-retention`
+- **Live App:** https://antbox-churnguard.streamlit.app
+- **Repository:** https://github.com/aayushmansingh051/antbox-churn-retention
 
 ---
 
