@@ -1,0 +1,138 @@
+{
+  "calibration": {
+    "note": "50/50 split on 2011-09-01 test set",
+    "raw": {
+      "brier": 0.1833,
+      "ece": 0.1081
+    },
+    "platt": {
+      "brier": 0.1717,
+      "ece": 0.0419
+    },
+    "isotonic": {
+      "brier": 0.1747,
+      "ece": 0.0442
+    }
+  },
+  "bootstrap_ci": [
+    {
+      "policy": "A. Heuristic (Recency)",
+      "mean_profit": -5.1,
+      "ci_95_low": -15.0,
+      "ci_95_high": 14.26,
+      "prob_profitable_pct": 37.3
+    },
+    {
+      "policy": "B. Churn-only (P(churn))",
+      "mean_profit": -13.27,
+      "ci_95_low": -15.0,
+      "ci_95_high": -10.15,
+      "prob_profitable_pct": 0.0
+    },
+    {
+      "policy": "C. Expected Value (EV > 0)",
+      "mean_profit": 85.06,
+      "ci_95_low": -15.0,
+      "ci_95_high": 350.54,
+      "prob_profitable_pct": 27.8
+    }
+  ],
+  "slice_audit": [
+    {
+      "group": "Segment",
+      "slice": "Wholesale",
+      "customers": 20,
+      "churn_rate": 0.05,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "brier": 0.0045
+    },
+    {
+      "group": "Segment",
+      "slice": "Retail",
+      "customers": 1903,
+      "churn_rate": 0.3216,
+      "roc_auc": 0.7671,
+      "pr_auc": 0.5804,
+      "brier": 0.1934
+    },
+    {
+      "group": "Geography",
+      "slice": "UK",
+      "customers": 1718,
+      "churn_rate": 0.3225,
+      "roc_auc": 0.7748,
+      "pr_auc": 0.5914,
+      "brier": 0.1914
+    },
+    {
+      "group": "Geography",
+      "slice": "International",
+      "customers": 205,
+      "churn_rate": 0.2878,
+      "roc_auc": 0.7321,
+      "pr_auc": 0.4686,
+      "brier": 0.1926
+    },
+    {
+      "group": "Frequency",
+      "slice": "Single-order",
+      "customers": 298,
+      "churn_rate": 0.594,
+      "roc_auc": 0.5971,
+      "pr_auc": 0.694,
+      "brier": 0.2504
+    },
+    {
+      "group": "Frequency",
+      "slice": "Repeat",
+      "customers": 1625,
+      "churn_rate": 0.2683,
+      "roc_auc": 0.7622,
+      "pr_auc": 0.5104,
+      "brier": 0.1807
+    }
+  ],
+  "drift_check": [
+    {
+      "feature": "recency_days",
+      "ref_cutoff": "2011-06-01",
+      "cur_cutoff": "2011-09-01",
+      "psi": 0.0874,
+      "ks_stat": 0.0811,
+      "ks_pvalue": 1e-05
+    },
+    {
+      "feature": "last_90_spend",
+      "ref_cutoff": "2011-06-01",
+      "cur_cutoff": "2011-09-01",
+      "psi": 0.0096,
+      "ks_stat": 0.0307,
+      "ks_pvalue": 0.31109
+    },
+    {
+      "feature": "frequency",
+      "ref_cutoff": "2011-06-01",
+      "cur_cutoff": "2011-09-01",
+      "psi": 0.0065,
+      "ks_stat": 0.0196,
+      "ks_pvalue": 0.83897
+    },
+    {
+      "feature": "monetary_net",
+      "ref_cutoff": "2011-06-01",
+      "cur_cutoff": "2011-09-01",
+      "psi": 0.0041,
+      "ks_stat": 0.0215,
+      "ks_pvalue": 0.75072
+    },
+    {
+      "feature": "avg_order_value",
+      "ref_cutoff": "2011-06-01",
+      "cur_cutoff": "2011-09-01",
+      "psi": 0.0043,
+      "ks_stat": 0.0202,
+      "ks_pvalue": 0.81441
+    }
+  ]
+}

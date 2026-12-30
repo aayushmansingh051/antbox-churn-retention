@@ -1,0 +1,15 @@
+{
+  "test_cutoff": "2011-09-01",
+  "test_customers": 1923,
+  "test_churn_rate": 0.3188,
+  "baseline_recency": {
+    "roc_auc": 0.5956,
+    "pr_auc": 0.3938,
+    "brier": 0.2485
+  },
+  "xgboost": {
+    "roc_auc": 0.7707,
+    "pr_auc": 0.5809,
+    "brier": 0.1915
+  }
+}

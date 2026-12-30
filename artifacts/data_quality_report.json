@@ -1,0 +1,36 @@
+{
+  "rows_in": 1067371,
+  "revenue_in": 19287250.57,
+  "steps": [
+    {
+      "step": "remove_exact_duplicates",
+      "rows_removed": 34335,
+      "rows_remaining": 1033036,
+      "revenue_removed": 431716.87,
+      "revenue_remaining": 18855533.7
+    },
+    {
+      "step": "remove_missing_customer_id",
+      "rows_removed": 235151,
+      "rows_remaining": 797885,
+      "revenue_removed": 2565542.41,
+      "revenue_remaining": 16289991.29
+    },
+    {
+      "step": "remove_non_positive_price",
+      "rows_removed": 70,
+      "rows_remaining": 797815,
+      "revenue_removed": 0.0,
+      "revenue_remaining": 16289991.29
+    }
+  ],
+  "rows_out_ledger": 797815,
+  "revenue_out_ledger": 16289991.29,
+  "customer_table_net_revenue": 16289991.29,
+  "reconciled": true,
+  "unique_customers": 5939,
+  "cancelled_rows_flagged": 18390,
+  "cancelled_revenue_flagged": -1084812.98,
+  "multi_country_customers": 13,
+  "q4_revenue_share": 0.353
+}
